@@ -1,0 +1,29 @@
+name: "📊 Resultados de teste / Test results"
+description: Compartilhe os resultados do seu BioTrap para comparação com outros grupos.
+labels: ["test-results"]
+body:
+  - type: input
+    id: version
+    attributes: { label: Versão e modificações, placeholder: "V3 sem modificações" }
+    validations: { required: true }
+  - type: input
+    id: place
+    attributes: { label: Local e ambiente, placeholder: "Cidade/UF, ambiente interno ou externo" }
+  - type: input
+    id: period
+    attributes: { label: Período e duração }
+  - type: textarea
+    id: attractant
+    attributes: { label: Atrativo usado e preparo }
+  - type: input
+    id: n_total
+    attributes: { label: Insetos capturados (n) }
+  - type: input
+    id: n_dead
+    attributes: { label: Insetos mortos na captura (n) }
+  - type: textarea
+    id: method
+    attributes: { label: Metodologia, description: "Como contou, critério de mortalidade, condições ambientais medidas." }
+  - type: textarea
+    id: notes
+    attributes: { label: Observações, fotos e dados brutos }

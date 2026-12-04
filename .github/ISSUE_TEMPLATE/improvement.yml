@@ -1,0 +1,22 @@
+name: "💡 Proposta de melhoria / Improvement proposal"
+description: Sugira uma nova peça, mudança de projeto, recurso do site ou melhoria na documentação.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: Qual problema a melhoria resolve? }
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes: { label: Proposta, description: Descreva a solução. Inclua desenhos, links ou arquivos, se tiver. }
+    validations: { required: true }
+  - type: textarea
+    id: impact
+    attributes: { label: Impacto esperado, description: "Custo, facilidade de montagem, preservação dos espécimes, consumo de energia…" }
+  - type: checkboxes
+    id: license
+    attributes:
+      label: Licença
+      options:
+        - label: Concordo em licenciar esta contribuição sob as licenças do projeto (CERN-OHL-S-2.0 / MIT / CC BY-SA 4.0).
+          required: true

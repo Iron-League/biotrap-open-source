@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se você usar o BioTrap, por favor cite-o como abaixo. / If you use BioTrap, please cite it as below."
+title: "BioTrap: open-source technology for biodiversity monitoring"
+type: software
+authors:
+  - name: "Iron League"
+repository-code: "https://github.com/iron-league/biotrap-open-source"
+url: "https://iron-league.github.io/biotrap-open-source/"
+version: "V3"
+license:
+  - CERN-OHL-S-2.0
+  - MIT
+  - CC-BY-SA-4.0
+keywords:
+  - open hardware
+  - insect monitoring
+  - vector surveillance
+  - biodiversity
+  - arduino

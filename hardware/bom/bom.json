@@ -1,0 +1,165 @@
+{
+  "version": "V3",
+  "currency": "BRL",
+  "last_review": null,
+  "notes": {
+    "pt": "Fonte única da lista de materiais. Campos null significam 'A confirmar' e são exibidos assim no site. Não preencha preços ou links sem verificar com a equipe.",
+    "en": "Single source for the bill of materials. Null fields mean 'To be confirmed' and are displayed as such on the website. Do not fill in prices or links without verifying with the team."
+  },
+  "categories": [
+    {
+      "id": "electronics",
+      "name": { "pt": "Componentes eletrônicos", "en": "Electronic components" },
+      "items": [
+        {
+          "id": "arduino-nano",
+          "name": { "pt": "Arduino Nano (ou compatível)", "en": "Arduino Nano (or compatible)" },
+          "description": { "pt": "Microcontrolador que comanda o mecanismo do braço móvel, introduzido na V2.", "en": "Microcontroller that drives the moving-arm mechanism, introduced in V2." },
+          "function": { "pt": "Controle do mecanismo de movimentação", "en": "Controls the moving mechanism" },
+          "specs": { "pt": "Placa Arduino Nano. Versão exata (original ou clone, chip USB-serial) utilizada pela equipe: a confirmar.", "en": "Arduino Nano board. Exact version used by the team (original or clone, USB-serial chip): to be confirmed." },
+          "quantity": 1,
+          "price_brl": null,
+          "photo": null,
+          "status": "partial",
+          "suppliers": [
+            { "label": { "pt": "Loja oficial Arduino (internacional)", "en": "Official Arduino store (international)" }, "url": "https://store.arduino.cc/products/arduino-nano", "region": "intl" },
+            { "label": { "pt": "Busca no Mercado Livre (Brasil)", "en": "Mercado Livre search (Brazil)" }, "url": "https://lista.mercadolivre.com.br/arduino-nano", "region": "br", "search": true }
+          ]
+        },
+        {
+          "id": "arm-actuator",
+          "name": { "pt": "Atuador do braço móvel", "en": "Moving-arm actuator" },
+          "description": { "pt": "Componente que movimenta o braço comandado pelo Arduino Nano.", "en": "Component that moves the arm, driven by the Arduino Nano." },
+          "function": { "pt": "Movimentar o braço do mecanismo de condução", "en": "Moves the arm of the guiding mechanism" },
+          "specs": null,
+          "quantity": null,
+          "price_brl": null,
+          "photo": null,
+          "status": "pending",
+          "suppliers": []
+        },
+        {
+          "id": "led-universal",
+          "name": { "pt": "LED universal", "en": "Universal LED" },
+          "description": { "pt": "Fonte de luz do sistema de atração, adotada na V3.", "en": "Light source of the attraction system, adopted in V3." },
+          "function": { "pt": "Atração luminosa", "en": "Light attraction" },
+          "specs": null,
+          "quantity": null,
+          "price_brl": null,
+          "photo": null,
+          "status": "pending",
+          "suppliers": []
+        },
+        {
+          "id": "passive-components",
+          "name": { "pt": "Demais componentes do circuito", "en": "Other circuit components" },
+          "description": { "pt": "Resistores, transistores, conectores ou outros componentes usados no circuito real — levantamento pendente.", "en": "Resistors, transistors, connectors or other parts used in the real circuit — survey pending." },
+          "function": { "pt": "A confirmar", "en": "To be confirmed" },
+          "specs": null,
+          "quantity": null,
+          "price_brl": null,
+          "photo": null,
+          "status": "pending",
+          "suppliers": []
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "name": { "pt": "Componentes estruturais", "en": "Structural components" },
+      "items": [
+        {
+          "id": "housing",
+          "name": { "pt": "Estrutura principal (corpo da armadilha)", "en": "Main structure (trap body)" },
+          "description": { "pt": "Corpo que sustenta iluminação, mecanismo e compartimento de captura.", "en": "Body that holds the lighting, mechanism and capture compartment." },
+          "function": { "pt": "Suporte e proteção dos sistemas", "en": "Supports and protects the systems" },
+          "specs": null, "quantity": 1, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        },
+        {
+          "id": "moving-arm",
+          "name": { "pt": "Braço móvel", "en": "Moving arm" },
+          "description": { "pt": "Peça acionada pelo atuador; substituiu o ventilador da V1.", "en": "Part driven by the actuator; replaced the V1 fan." },
+          "function": { "pt": "Condução dos insetos sem fluxo de ar", "en": "Guides insects without airflow" },
+          "specs": null, "quantity": null, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        },
+        {
+          "id": "capture-chamber",
+          "name": { "pt": "Compartimento de captura", "en": "Capture compartment" },
+          "description": { "pt": "Recipiente onde os espécimes ficam retidos para identificação posterior.", "en": "Container where specimens are retained for later identification." },
+          "function": { "pt": "Retenção e preservação dos espécimes", "en": "Retains and preserves specimens" },
+          "specs": null, "quantity": 1, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        },
+        {
+          "id": "attractant-container",
+          "name": { "pt": "Recipiente do atrativo (feno em água)", "en": "Attractant container (hay infusion)" },
+          "description": { "pt": "Recipiente para a infusão de feno usada como atrativo na V3.", "en": "Container for the hay infusion used as attractant in V3." },
+          "function": { "pt": "Atração olfativa", "en": "Olfactory attraction" },
+          "specs": null, "quantity": 1, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        }
+      ]
+    },
+    {
+      "id": "printing",
+      "name": { "pt": "Materiais de impressão 3D", "en": "3D printing materials" },
+      "items": [
+        {
+          "id": "filament",
+          "name": { "pt": "Filamento para impressão 3D", "en": "3D printing filament" },
+          "description": { "pt": "Material das peças impressas. Tipo, cor e consumo usados pela equipe: a confirmar.", "en": "Material for printed parts. Type, color and amount used by the team: to be confirmed." },
+          "function": { "pt": "Fabricação das peças impressas", "en": "Manufacturing of printed parts" },
+          "specs": null, "quantity": null, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        }
+      ]
+    },
+    {
+      "id": "cables",
+      "name": { "pt": "Cabos e conexões", "en": "Cables and connections" },
+      "items": [
+        {
+          "id": "usb-cable",
+          "name": { "pt": "Cabo USB para programar o Arduino Nano", "en": "USB cable to program the Arduino Nano" },
+          "description": { "pt": "Cabo de dados (não apenas de carga) compatível com o conector da sua placa.", "en": "Data cable (not charge-only) matching your board's connector." },
+          "function": { "pt": "Gravação do firmware", "en": "Firmware upload" },
+          "specs": { "pt": "O Arduino Nano clássico usa conector Mini-USB; alguns compatíveis usam Micro-USB ou USB-C. Confira a sua placa.", "en": "The classic Arduino Nano uses a Mini-USB connector; some compatibles use Micro-USB or USB-C. Check your board." },
+          "quantity": 1, "price_brl": null, "photo": null, "status": "partial",
+          "suppliers": [
+            { "label": { "pt": "Busca no Mercado Livre (Brasil)", "en": "Mercado Livre search (Brazil)" }, "url": "https://lista.mercadolivre.com.br/cabo-mini-usb-dados", "region": "br", "search": true }
+          ]
+        },
+        {
+          "id": "wiring",
+          "name": { "pt": "Fios e conectores de ligação", "en": "Hook-up wires and connectors" },
+          "description": { "pt": "Fiação entre Arduino, atuador, LED e alimentação.", "en": "Wiring between Arduino, actuator, LED and power." },
+          "function": { "pt": "Interligação elétrica", "en": "Electrical interconnection" },
+          "specs": null, "quantity": null, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "name": { "pt": "Alimentação", "en": "Power" },
+      "items": [
+        {
+          "id": "power-supply",
+          "name": { "pt": "Fonte de alimentação", "en": "Power supply" },
+          "description": { "pt": "A alimentação foi revisada na V3. Tipo (bateria, fonte, USB), tensão e capacidade: a confirmar.", "en": "Power was revised in V3. Type (battery, adapter, USB), voltage and capacity: to be confirmed." },
+          "function": { "pt": "Energia para Arduino, atuador e LED", "en": "Powers Arduino, actuator and LED" },
+          "specs": null, "quantity": null, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        }
+      ]
+    },
+    {
+      "id": "supplies",
+      "name": { "pt": "Materiais complementares", "en": "Supplies" },
+      "items": [
+        {
+          "id": "hay",
+          "name": { "pt": "Feno", "en": "Hay" },
+          "description": { "pt": "Usado para preparar a infusão atrativa. Quantidade, proporção e tempo de preparo: a confirmar.", "en": "Used to prepare the attractant infusion. Amount, ratio and preparation time: to be confirmed." },
+          "function": { "pt": "Atrativo (infusão)", "en": "Attractant (infusion)" },
+          "specs": null, "quantity": null, "price_brl": null, "photo": null, "status": "pending", "suppliers": []
+        }
+      ]
+    }
+  ]
+}

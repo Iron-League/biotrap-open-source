@@ -1,0 +1,74 @@
+{
+  "notes": {
+    "pt": "Manifesto das peças impressas. Ao adicionar um arquivo, coloque-o em stl/ (e step/, se houver) e preencha 'stl' com o nome do arquivo. Peças com 'stl': null aparecem no site como 'Arquivo pendente'.",
+    "en": "Printed parts manifest. When adding a file, place it in stl/ (and step/, if available) and set 'stl' to the file name. Parts with 'stl': null appear on the website as 'File pending'."
+  },
+  "parts": [
+    {
+      "id": "housing",
+      "name": {
+        "pt": "Estrutura principal",
+        "en": "Main structure"
+      },
+      "function": {
+        "pt": "Corpo da armadilha",
+        "en": "Trap body"
+      },
+      "stl": null,
+      "step": null,
+      "dimensions_mm": null,
+      "material": null,
+      "settings": {
+        "layer_height_mm": null,
+        "infill_percent": null,
+        "supports": null,
+        "orientation": null
+      },
+      "quantity": null
+    },
+    {
+      "id": "moving-arm",
+      "name": {
+        "pt": "Braço móvel",
+        "en": "Moving arm"
+      },
+      "function": {
+        "pt": "Condução dos insetos ao compartimento",
+        "en": "Guides insects into the compartment"
+      },
+      "stl": null,
+      "step": null,
+      "dimensions_mm": null,
+      "material": null,
+      "settings": {
+        "layer_height_mm": null,
+        "infill_percent": null,
+        "supports": null,
+        "orientation": null
+      },
+      "quantity": null
+    },
+    {
+      "id": "capture-chamber",
+      "name": {
+        "pt": "Compartimento de captura",
+        "en": "Capture compartment"
+      },
+      "function": {
+        "pt": "Retenção dos espécimes",
+        "en": "Specimen retention"
+      },
+      "stl": null,
+      "step": null,
+      "dimensions_mm": null,
+      "material": null,
+      "settings": {
+        "layer_height_mm": null,
+        "infill_percent": null,
+        "supports": null,
+        "orientation": null
+      },
+      "quantity": null
+    }
+  ]
+}

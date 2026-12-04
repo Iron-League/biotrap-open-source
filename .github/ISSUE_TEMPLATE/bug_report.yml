@@ -1,0 +1,26 @@
+name: "🐞 Relato de problema / Bug report"
+description: Algo não funciona na montagem, no firmware ou na documentação.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options: [Hardware / estrutura, Impressão 3D, Eletrônica, Firmware, Documentação / site, Outro]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Versão do BioTrap, placeholder: "V3" }
+  - type: textarea
+    id: what
+    attributes: { label: O que aconteceu?, description: Descreva o problema e o que você esperava. }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Como reproduzir, placeholder: "1. ...\n2. ..." }
+  - type: textarea
+    id: env
+    attributes: { label: Ambiente, description: "Placa (original/compatível), sistema operacional, versão da Arduino IDE, mensagem de erro completa." }
+  - type: textarea
+    id: media
+    attributes: { label: Fotos ou capturas de tela }

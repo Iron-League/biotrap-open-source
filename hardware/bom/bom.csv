@@ -1,0 +1,14 @@
+categoria,id,nome,quantidade,funcao,especificacoes,preco_estimado_brl,link_compra,status
+Componentes eletrônicos,arduino-nano,Arduino Nano (ou compatível),1,Controle do mecanismo de movimentação,"Placa Arduino Nano. Versão exata (original ou clone, chip USB-serial) utilizada pela equipe: a confirmar.",A confirmar,https://store.arduino.cc/products/arduino-nano; https://lista.mercadolivre.com.br/arduino-nano,partial
+Componentes eletrônicos,arm-actuator,Atuador do braço móvel,A confirmar,Movimentar o braço do mecanismo de condução,A confirmar,A confirmar,A confirmar,pending
+Componentes eletrônicos,led-universal,LED universal,A confirmar,Atração luminosa,A confirmar,A confirmar,A confirmar,pending
+Componentes eletrônicos,passive-components,Demais componentes do circuito,A confirmar,A confirmar,A confirmar,A confirmar,A confirmar,pending
+Componentes estruturais,housing,Estrutura principal (corpo da armadilha),1,Suporte e proteção dos sistemas,A confirmar,A confirmar,A confirmar,pending
+Componentes estruturais,moving-arm,Braço móvel,A confirmar,Condução dos insetos sem fluxo de ar,A confirmar,A confirmar,A confirmar,pending
+Componentes estruturais,capture-chamber,Compartimento de captura,1,Retenção e preservação dos espécimes,A confirmar,A confirmar,A confirmar,pending
+Componentes estruturais,attractant-container,Recipiente do atrativo (feno em água),1,Atração olfativa,A confirmar,A confirmar,A confirmar,pending
+Materiais de impressão 3D,filament,Filamento para impressão 3D,A confirmar,Fabricação das peças impressas,A confirmar,A confirmar,A confirmar,pending
+Cabos e conexões,usb-cable,Cabo USB para programar o Arduino Nano,1,Gravação do firmware,O Arduino Nano clássico usa conector Mini-USB; alguns compatíveis usam Micro-USB ou USB-C. Confira a sua placa.,A confirmar,https://lista.mercadolivre.com.br/cabo-mini-usb-dados,partial
+Cabos e conexões,wiring,Fios e conectores de ligação,A confirmar,Interligação elétrica,A confirmar,A confirmar,A confirmar,pending
+Alimentação,power-supply,Fonte de alimentação,A confirmar,"Energia para Arduino, atuador e LED",A confirmar,A confirmar,A confirmar,pending
+Materiais complementares,hay,Feno,A confirmar,Atrativo (infusão),A confirmar,A confirmar,A confirmar,pending

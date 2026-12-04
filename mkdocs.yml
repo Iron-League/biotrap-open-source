@@ -1,0 +1,159 @@
+site_name: BioTrap
+site_description: Open-source technology for biodiversity monitoring — Iron League
+site_author: Iron League
+site_url: https://iron-league.github.io/biotrap-open-source/
+repo_url: https://github.com/iron-league/biotrap-open-source
+repo_name: iron-league/biotrap-open-source
+edit_uri: edit/main/docs/
+copyright: >
+  BioTrap © Iron League — Hardware: CERN-OHL-S-2.0 · Software: MIT · Documentação: CC BY-SA 4.0
+
+theme:
+  name: material
+  language: pt-BR
+  logo: assets/logos/iron-league-mark.svg
+  favicon: assets/logos/favicon.svg
+  icon:
+    repo: fontawesome/brands/github
+    admonition:
+      pending: material/progress-clock
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+    - content.action.view
+    - toc.follow
+
+plugins:
+  - search:
+      lang: [pt, en]
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: pt
+          default: true
+          name: Português
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Open-source technology for biodiversity monitoring — Iron League
+          nav_translations:
+            Início: Home
+            01 · Introdução: 01 · Introduction
+            02 · Hardware: 02 · Hardware
+            03 · Materiais: 03 · Materials
+            04 · Impressão 3D: 04 · 3D printing
+            05 · Montagem: 05 · Assembly
+            06 · Eletrônica: 06 · Electronics
+            07 · Software: 07 · Software
+            08 · Testes: 08 · Testing
+            09 · Solução de problemas: 09 · Troubleshooting
+            Perguntas frequentes: FAQ
+            10 · Contribua: 10 · Contribute
+            11 · Créditos e licenças: 11 · Credits & licenses
+            Status da documentação: Documentation status
+            Construir: Build
+            Referência: Reference
+            Comunidade: Community
+
+hooks:
+  - hooks/copy_repo_files.py
+
+nav:
+  - Início: index.md
+  - Construir:
+      - 01 · Introdução: introduction/index.md
+      - 02 · Hardware: hardware/index.md
+      - 03 · Materiais: materials/index.md
+      - 04 · Impressão 3D: 3d-printing/index.md
+      - 05 · Montagem: assembly/index.md
+      - 06 · Eletrônica: electronics/index.md
+      - 07 · Software: software/index.md
+  - Referência:
+      - 08 · Testes: testing/index.md
+      - 09 · Solução de problemas: troubleshooting/index.md
+      - Perguntas frequentes: faq/index.md
+  - Comunidade:
+      - 10 · Contribua: contributing/index.md
+      - 11 · Créditos e licenças: credits/index.md
+      - Status da documentação: status/index.md
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/iron-league/biotrap-open-source
+      name: Repositório no GitHub
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/biotrap.js
+
+exclude_docs: |
+  assets/**/README.md

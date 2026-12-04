@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Inter, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">BioTrap — functional flow</title>
+  <desc id="d">Schematic diagram: light and olfactory attraction, insect entry, guidance by the moving arm, retention in the capture compartment and later identification.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03081a"/><stop offset="1" stop-color="#0a1f44"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#00c2ff"/></marker>
+  </defs>
+  <rect width="960" height="300" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#1e90ff" stroke-width="1.5">
+    <rect x="30" y="70" width="160" height="130" rx="14" fill="#0f2c5c"/>
+    <rect x="215" y="70" width="160" height="130" rx="14" fill="#0f2c5c"/>
+    <rect x="400" y="70" width="160" height="130" rx="14" fill="#0f2c5c"/>
+    <rect x="585" y="70" width="160" height="130" rx="14" fill="#0f2c5c"/>
+    <rect x="770" y="70" width="160" height="130" rx="14" fill="#0f2c5c" stroke-dasharray="6 5"/>
+  </g>
+  <g stroke="#00c2ff" stroke-width="2" marker-end="url(#a)">
+    <line x1="192" y1="135" x2="212" y2="135"/><line x1="377" y1="135" x2="397" y2="135"/>
+    <line x1="562" y1="135" x2="582" y2="135"/><line x1="747" y1="135" x2="767" y2="135"/>
+  </g>
+  <g fill="#00c2ff" font-size="12" font-weight="700" letter-spacing="1.5">
+    <text x="48" y="96">01 · ATTRACTION</text><text x="233" y="96">02 · ENTRY</text><text x="418" y="96">03 · GUIDANCE</text>
+    <text x="603" y="96">04 · CAPTURE</text><text x="788" y="96">05 · ANALYSIS</text>
+  </g>
+  <g fill="#f5f8ff" font-size="14">
+    <text x="48" y="128">Universal LED</text><text x="48" y="150">Hay infusion</text><text x="48" y="172">in water</text>
+    <text x="233" y="128">Insect approaches</text><text x="233" y="150">and enters</text><text x="233" y="172">the trap</text>
+    <text x="418" y="128">Moving arm</text><text x="418" y="150">(Arduino Nano)</text><text x="418" y="172">no fan</text>
+    <text x="603" y="128">Compartment</text><text x="603" y="150">retains the</text><text x="603" y="172">preserved specimen</text>
+    <text x="788" y="128">Identification</text><text x="788" y="150">later, outside</text><text x="788" y="172">the trap</text>
+  </g>
+  <text x="30" y="40" fill="#f5f8ff" font-size="18" font-weight="800">How BioTrap works</text>
+  <text x="30" y="270" fill="#9fb7da" font-size="12">Schematic diagram (not a photograph, not to scale). Step 05 happens outside the device.</text>
+</svg>
